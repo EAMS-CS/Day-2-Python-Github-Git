@@ -1,6 +1,6 @@
 # Basic Python Concepts
 
-These files cover the basic Python concepts discussed in the slides for **Meeting 2**.
+These files cover the basic Python concepts discussed in the slides for Meeting 2.
 
 You can use these files as a refresher or as a resource to get started with Python.
 
